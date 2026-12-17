@@ -4314,5 +4314,34 @@
   "stars": 601,
   "logo": "assets/logos/go-linux-gh.jpg",
   "logo_src": "github-avatar:goccy"
+ },
+ {
+  "slug": "unkernel",
+  "name": "unkernel (pithings)",
+  "category": "open-source-runtimes",
+  "category_name": "Open-source sandboxes",
+  "url": "https://unkernel.dev/",
+  "iso": "wasm",
+  "iso_label": "WebAssembly Linux kernel",
+  "isolation": "Linux 7.x compiled to one wasm module and run in a WebAssembly engine (Node or the browser): the kernel is real Linux (syscalls, scheduler, MMU, ext4, TCP/IP), only aarch64 user programs are emulated (kwemu); host access only through the sockets, disks, 9p mounts and devices the host passes in (README)",
+  "state": [
+   "snapshot",
+   "fork"
+  ],
+  "deploy": [
+   "local"
+  ],
+  "unit": "free",
+  "free_tier": "yes",
+  "pricing_url": "",
+  "pricing_text": "free (open source: MIT SDK, GPL-2.0 kernel)",
+  "license": "GPL-2.0-or-later (kernel), MIT (SDK)",
+  "selfhost": "yes",
+  "notes": "Reaches /init about 70 ms after start; a snapshot is the guest memory (idle base shell 46 MiB in a 2 GiB guest) and snapshot({forkDisks:true}) gives each restore independent disks; the browser page boots an Alpine or Debian desktop with Wayland/X11 windows, virgl on WebGL2 and Vulkan on WebGPU; npm package unkernel, npx unkernel; no IPv6, no inbound connections except tailnet peers; host files through 9p mounts.",
+  "named_by": "user-request",
+  "repo": "pithings/unkernel",
+  "stars": 7506,
+  "logo": "assets/logos/unkernel-gh.png",
+  "logo_src": "github-avatar:pithings"
  }
 ]
