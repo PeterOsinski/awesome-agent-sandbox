@@ -8,7 +8,7 @@ Items are links to the vendor. Every entry links to its WhichSandbox profile for
 
 ## Contents
 
-- [Cloud sandbox APIs](#cloud-sandbox-apis) (36)
+- [Cloud sandbox APIs](#cloud-sandbox-apis) (37)
 - [Code interpreter APIs](#code-interpreter-apis) (9)
 - [Browser & computer-use infrastructure](#browser--computer-use-infrastructure) (39)
 - [Open-source sandboxes](#open-source-sandboxes) (60)
@@ -27,6 +27,7 @@ Managed sandbox-as-a-service: spin up an isolated microVM or container over an A
 - **[Blaxel](https://blaxel.ai/)** — Best for long-running agents that enter standby; outbound proxy in public preview (guide). ([profile](https://whichsandbox.dev/sandboxes/blaxel/))
 - **[boat](https://boat.dev/)** — Y Combinator-backed; disk-level forking from a snapshot, auto-stop default 1 hour (up to 30 days), disk saved every minute while running; sandboxes run in Germany, Finland and France only; no GPU. Ranked #2 in the starsling V8 Web Tooling race (28.06 runs/s). ([profile](https://whichsandbox.dev/sandboxes/boat/))
 - **[boxd (self-host)](https://boxd.sh)** — Installer that sets up a complete boxd cluster (console, CLI, API) in your GCP project, AWS account or on bare-metal servers with KVM; machines can be forked and snapshotted. boxd software ships as signed release binaries, not source. ([source](https://github.com/boxd-sh/self-host) · [profile](https://whichsandbox.dev/sandboxes/boxd/))
+- **[briq](https://briq.cloud/)** — Firecracker microVM sandboxes and services (Postgres, Redis, any OCI image) for agents, through a remote MCP server, CLI or REST API; billed per second, idle services sleep. ([source](https://github.com/briq-cloud/briqyard) · runtime open source AGPL-3.0, hosted service)
 - **[Celesto](https://celesto.ai/)** — Gives an agent its own computer (code, browser, desktop) via Python SDK/CLI; persistent workspaces and snapshots that pause/restore memory, disk and active processes. Can run locally or in Celesto Cloud. ([source](https://github.com/CelestoAI/celesto) · [profile](https://whichsandbox.dev/sandboxes/celesto/) · open source, self-host)
 - **[Cloudflare Sandbox SDK](https://developers.cloudflare.com/sandbox/)** — Containers + Dynamic Workers; snapshots; MCP servers; limits page documented. ([source](https://github.com/cloudflare/cloudflare-docs) · [profile](https://whichsandbox.dev/sandboxes/cloudflare-sandbox-sdk/))
 - **[CreateOS Sandbox](https://createos.sh/products/sandbox)** — By NodeOps; docs state pause/resume/fork of full VM state and per-second billing; SDKs in six languages; Claude Code plugin, private networking; runs its own CI and Anchor Browser. ([profile](https://whichsandbox.dev/sandboxes/createos/) · open core, free tier)
