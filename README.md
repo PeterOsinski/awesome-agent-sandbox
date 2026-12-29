@@ -8,7 +8,7 @@ Items are links to the vendor. Every entry links to its WhichSandbox profile for
 
 ## Contents
 
-- [Cloud sandbox APIs](#cloud-sandbox-apis) (38)
+- [Cloud sandbox APIs](#cloud-sandbox-apis) (39)
 - [Code interpreter APIs](#code-interpreter-apis) (9)
 - [Browser & computer-use infrastructure](#browser--computer-use-infrastructure) (39)
 - [Open-source sandboxes](#open-source-sandboxes) (61)
@@ -31,6 +31,7 @@ Managed sandbox-as-a-service: spin up an isolated microVM or container over an A
 - **[Celesto](https://celesto.ai/)** — Gives an agent its own computer (code, browser, desktop) via Python SDK/CLI; persistent workspaces and snapshots that pause/restore memory, disk and active processes. Can run locally or in Celesto Cloud. ([source](https://github.com/CelestoAI/celesto) · [profile](https://whichsandbox.dev/sandboxes/celesto/) · open source, self-host)
 - **[Cloudflare Sandbox SDK](https://developers.cloudflare.com/sandbox/)** — Containers + Dynamic Workers; snapshots; MCP servers; limits page documented. ([source](https://github.com/cloudflare/cloudflare-docs) · [profile](https://whichsandbox.dev/sandboxes/cloudflare-sandbox-sdk/))
 - **[CreateOS Sandbox](https://createos.sh/products/sandbox)** — By NodeOps; docs state pause/resume/fork of full VM state and per-second billing; SDKs in six languages; Claude Code plugin, private networking; runs its own CI and Anchor Browser. ([profile](https://whichsandbox.dev/sandboxes/createos/) · open core, free tier)
+- **[Cubicle](https://cubicle.sh/)** — Full Linux VMs on KVM with their own kernel, systemd, Docker and nested KVM; pause keeps memory and disk, live fork and snapshots; TypeScript SDK, HTTP API and CLI; x86-64 and CPU only; no custom images; hosted in the EU.
 - **[Daytona](https://www.daytona.io/)** — Best for multiple runtime classes and deployment models; has managed + self-host (OSS). ([profile](https://whichsandbox.dev/sandboxes/daytona/) · open source, self-host, free tier)
 - **[DigitalOcean MicroVMs](https://www.digitalocean.com/products/microvms)** — Bring your own container image; per-MicroVM authenticated HTTPS endpoint; pause preserves memory, files and running processes; checkpoints to start new MicroVMs; VPC private networking; powers DigitalOcean Managed Agents. Benchmark run observed 8 vCPU/15.64 GiB (not compute-matched). ([profile](https://whichsandbox.dev/sandboxes/digitalocean-microvms/))
 - **[Docker Sandboxes](https://www.docker.com/products/docker-sandboxes/)** — sbx CLI; runs Claude Code, Codex, Gemini, Kiro; local or Docker-managed cloud; credentials never enter VM; MCP support; org-wide controls. ([profile](https://whichsandbox.dev/sandboxes/docker-sandboxes/))
